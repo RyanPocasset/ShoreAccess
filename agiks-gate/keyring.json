@@ -1,0 +1,16 @@
+{
+ "v": 1,
+ "kit": "1.1.0",
+ "site": "shoreaccess",
+ "build": "b4bde5e30593cf0d",
+ "created": "2026-12-15T21:18:13.159Z",
+ "partners": {
+  "0f1bef415df7e2ac7337de3c9ae4401e84a36f31f69aba42d5d6f2e73a793b66": {
+   "salt": "IqudZYhx2Js5vsnqwS1XKA==",
+   "iter": 600000,
+   "epk": "Fm0IkoRXjWJVsDnYIFlDZYnUmffsccL3VFcf+SYH23s=",
+   "iv": "JQgdI2R3UqIpDyu+",
+   "ct": "UtTzaUduu1bJCs0A9iVejd2yd4Bhsj3dm8Esptn1Eydz8jQbRAnqqgupdDVSKd70RdaJrUEEMYasrNfS+bAV9goo5Yc2Ik9a2VlJruMiBVZa90VBrHbuCiV3zUZ/qoTtDzTeNS/kx1/jR7wyc6OrtXA="
+  }
+ }
+}
